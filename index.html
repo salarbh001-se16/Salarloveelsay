@@ -97,7 +97,7 @@ body {
 <div id="bgHearts"></div>
 
 <audio id="bgMusic" autoplay loop preload="auto">
-  <source src="https://files.catbox.moe/lovgot.mp3" type="audio/mpeg">
+  <source src="Shadmehr%20Aghili%20Setareh.mp3" type="audio/mpeg">
 </audio>
 
 <div class="container">
@@ -246,7 +246,7 @@ window.addEventListener("DOMContentLoaded", function () {
   }
   albumImg.addEventListener("error", function () { showImg(currentImg + 1); });
   updateTimer(); setInterval(updateTimer, 1000);
-  showImg(0); restartAutoSlide();
+  showImg(0); setInterval(function () { showImg(currentImg + 1); }, 5000);
   setInterval(createHeart, 500);
   for (var i = 0; i < 12; i++) setTimeout(createHeart, i * 200);
   bgMusic.play().then(function () { updateMusicButton(); musicHint.textContent = "آهنگ در حال پخش است ❤️"; }).catch(function () { updateMusicButton(); });
@@ -256,4 +256,5 @@ window.addEventListener("DOMContentLoaded", function () {
 });
 </script>
 </body>
-            </html>
+
+</html>
